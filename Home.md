@@ -48,9 +48,9 @@ In the example above, nothing will print because none of the case arguments equa
 
 In this code we can add the following line:
 
-`if s.default():
+`if s.default():`
 
-    print("Big number")`
+`    print("Big number")`
 
 And the program would output "Big number". If the target was 4, on the other hand, the program would output "Four".
 
