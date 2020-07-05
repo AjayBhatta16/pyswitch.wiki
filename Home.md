@@ -24,36 +24,33 @@ The `s.case()` method is a function that takes one argument, typically of the sa
 
 Example:
 
-`
-target = 5
+`target = 5`
 
-s = Switch(target)
+`s = Switch(target)`
 
-if s.case(1):
+`if s.case(1):`
 
-    print("One")
+ `   print("One")`
 
-if s.case(2):
+`if s.case(2):`
 
-    print("Two")
+ `   print("Two")`
 
-if s.case(3):
+`if s.case(3):`
 
-    print("Three")
+ `   print("Three")`
 
-if s.case(4):
+`if s.case(4):`
 
-    print("Four")
-`
+ `   print("Four")`
 
 In the example above, nothing will print because none of the case arguments equal the target. This is where the `s.default()` method comes in. The case method tracks all of the return values, and the default returns `True` if and only if all of the cases tested returned `False`
 
 In this code we can add the following line:
 
-`
-if s.default():
-    print("Big number")
-`
+`if s.default():`
+
+ `   print("Big number")`
 
 And the program would output "Big number". If the target was 4, on the other hand, the program would output "Four".
 
