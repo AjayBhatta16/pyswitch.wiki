@@ -26,14 +26,23 @@ Example:
 
 `
 target = 5
+
 s = Switch(target)
+
 if s.case(1):
+
     print("One")
+
 if s.case(2):
+
     print("Two")
+
 if s.case(3):
+
     print("Three")
+
 if s.case(4):
+
     print("Four")
 `
 
